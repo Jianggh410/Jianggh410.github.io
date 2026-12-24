@@ -3,6 +3,7 @@ const labels = [...document.querySelectorAll('[data-zh]')].map(node=>[node,node.
 function translate(zh){
   document.documentElement.lang = zh ? 'zh-CN':'en';
   for(const [node,en,cn] of labels) node.textContent = zh ? cn:en;
+  $(".portrait").alt = $("h1").textContent;
 }
 translate(location.search.includes('lang=zh'));
 $('#language').onclick = () => {

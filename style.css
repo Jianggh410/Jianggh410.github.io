@@ -11,7 +11,6 @@ aside{position:sticky;top:var(--top);align-self:start;max-height:calc(100dvh - v
 .portrait{display:block;width:clamp(125px,22vh,190px);height:auto;border:1px solid var(--line);padding:4px}
 h1,h2{font-family:Georgia,"Songti SC",serif;line-height:1.25;color:#292c30}
 h1{font-size:26px;margin:18px 0 12px}
-h1 span{font-size:21px;white-space:nowrap}
 .links{display:flex;gap:4px;margin:12px 0 0 -8px;color:#555}
 .links a,button,nav a,footer{display:flex;align-items:center;gap:8px}
 .links a{width:44px;height:44px;justify-content:center}
