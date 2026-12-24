@@ -26,7 +26,13 @@ nav [aria-current]:before{width:28px;background:currentColor}
 section{padding-bottom:34px}
 section+section{padding-top:30px;border-top:1px solid var(--line)}
 h2{font-size:34px;letter-spacing:-.02em;margin-bottom:16px}
-#about p{font-size:18px}
+html[lang="en"] #about [lang="zh-CN"],html[lang="zh-CN"] #about [lang="en"]{display:none}
+#about a{color:var(--accent)}
+#about a:hover{text-decoration:underline}
+#about p+p{margin-top:16px}
+#about p[lang]{margin-top:0}
+#about ul{padding-left:1.3em;margin:12px 0 16px}
+#about li+li{margin-top:6px}
 figure{max-width:550px;margin:22px auto 28px}
 #zoom{display:block;position:relative;cursor:zoom-in}
 #zoom img{display:block;width:100%;height:auto}
@@ -63,6 +69,5 @@ nav a:before,#language svg{display:none}
 nav [aria-current]{border-color:currentColor}
 #language{margin:0 0 0 4vw;height:52px;font-size:inherit}
 h2{font-size:29px}
-#about p{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
