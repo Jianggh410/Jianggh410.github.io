@@ -1,0 +1,77 @@
+*{box-sizing:border-box}
+:root{--blue:#185db1;--ink:#112947;--line:#dce5ef;scroll-padding-top:74px;scroll-behavior:smooth}
+body,figure,h1,h2,h3,p{margin:0}
+body{font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink)}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{background:none;border:0;font:inherit;padding:0}
+a:hover,button:hover,.active{color:var(--blue)}
+svg{width:1.2em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1080px,88%);margin:auto}
+header{position:sticky;top:0;background:white;z-index:2;border-bottom:1px solid var(--line)}
+.bar,nav,.brand,button,.links,.links a,.intro,footer{display:flex;align-items:center}
+.bar{height:74px;font-size:16px;font-weight:500}
+.brand{font:bold 23px Georgia,serif;gap:8px;margin-right:auto}
+nav{gap:36px;height:100%}
+nav a{position:relative;line-height:74px}
+.active:after{content:"";position:absolute;bottom:13px;left:0;right:0;height:2px;background:var(--blue)}
+#language{margin-left:32px;border-left:1px solid #ced9e6;padding-left:24px;gap:7px;font-size:15px}
+#about{background:linear-gradient(107deg,#f6faff,#e4f0ff);position:relative;isolation:isolate}
+canvas{position:absolute;width:100%;height:100%;mask-image:linear-gradient(90deg,transparent 39%,#000 75%);z-index:-1}
+.intro{padding:65px 0;justify-content:space-between;gap:32px}
+.intro>div{max-width:600px}
+.portrait{width:26%;max-width:260px;aspect-ratio:1;object-fit:cover;object-position:center 17%;border:7px solid white;border-radius:50%;box-shadow:0 10px 35px #234c8521;margin-right:6%}
+h1,h2{font-family:Georgia,"Songti SC",serif;line-height:1.16}
+h1{font-size:clamp(42px,4.7vw,64px);letter-spacing:-.035em;margin-bottom:15px}
+h1 span{font:500 .51em "Songti SC",serif;letter-spacing:.07em;vertical-align:middle;margin-left:8px}
+.role{color:var(--blue);font-size:22px;font-weight:600}
+.school{font-size:20px}
+p{color:#374961}
+.intro p{margin:18px 0 24px;font-size:18px}
+.links{color:var(--blue);font-weight:500;gap:22px;font-size:16px}
+.links a{gap:8px;line-height:1.3}
+.links a:hover,footer a:hover{text-decoration:underline}
+.github{border-left:1px solid #b7cce3;padding-left:22px}
+.block{padding:52px 0 56px;border-bottom:1px solid var(--line)}
+h2{font-size:38px;letter-spacing:-.025em;margin-bottom:32px}
+h2:after{display:block;content:"";width:43px;height:3px;margin-top:12px;background:var(--blue)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5%}
+#zoom{display:block;position:relative;border:1px solid var(--line);border-radius:12px;padding:17px;cursor:zoom-in}
+#zoom:hover{border-color:#79a9db}
+#zoom img{display:block;width:100%;height:auto}
+#zoom svg{position:absolute;bottom:10px;right:10px;color:#536987}
+figcaption{text-align:center;font:italic 16px Georgia,serif;color:#526783;margin-top:13px}
+h3{font-size:22px;margin-bottom:6px;line-height:1.35;color:var(--blue)}
+article+article{margin-top:22px}
+.row{display:grid;grid-template-columns:30% 1fr auto;gap:20px;align-items:baseline}
+.row+.row{margin-top:22px}
+.row span{color:#374961}
+time,footer{font-size:15px;color:#536987}
+footer{justify-content:space-between;padding:32px 0}
+dialog{padding:0;border:0;border-radius:10px}
+dialog::backdrop{background:#102442aa}
+dialog img{display:block;max-width:92vw;max-height:85vh}
+dialog button{position:absolute;right:0;top:0;background:white;width:36px;height:36px;justify-content:center;font-size:26px}
+@media(max-width:900px){
+.portrait{margin:0}.bar{font-size:15px}nav{gap:20px}
+#language{margin-left:18px;padding-left:15px}
+.grid{grid-template-columns:1fr;gap:26px}figure{max-width:580px;margin:auto}
+}
+@media(max-width:760px){
+:root{scroll-padding-top:100px}
+.bar{flex-wrap:wrap;height:98px}
+nav{order:3;width:100%;justify-content:space-between;height:40px;gap:0;font-size:14px}
+nav a{line-height:40px}.active:after{bottom:0}
+.intro{flex-direction:column-reverse;text-align:center;padding:36px 0;gap:20px}
+.portrait{width:152px;border-width:5px}
+canvas{height:220px;mask-image:linear-gradient(#000 60%,transparent)}
+h1{font-size:clamp(28px,8vw,42px)}
+.role{font-size:18px}.school{font-size:17px}
+.intro p,body{font-size:16px}.intro p{text-align:left}
+.links{flex-wrap:wrap;justify-content:center;gap:12px;font-size:clamp(12px,3.6vw,16px)}
+.github{padding-left:12px}
+.block{padding:34px 0}h2{font-size:31px;margin-bottom:24px}
+.row{grid-template-columns:1fr auto;gap:5px}
+.row span{grid-area:2/1/3/3}
+#zoom{padding:8px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
