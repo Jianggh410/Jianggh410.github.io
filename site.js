@@ -8,35 +8,29 @@ translate(location.search.includes('lang=zh'));
 $('#language').onclick = () => {
   const zh = document.documentElement.lang==='en';
   translate(zh);
+  highlight();
   history.replaceState(null,'',location.pathname+(zh?'?lang=zh':'')+location.hash);
 };
 $('#zoom').onclick = e => {e.preventDefault(); $('dialog').showModal()};
 $('dialog').onclick = e => {if(e.target===$('dialog')) e.target.close()};
+const sections = [...document.querySelectorAll('section')];
+const links = [...document.querySelectorAll('nav a')];
 function highlight(){
-  let id='about';
-  for(const s of document.querySelectorAll('section')) if(s.getBoundingClientRect().top<innerHeight*.36) id=s.id;
-  if(innerHeight+scrollY>=document.body.scrollHeight-2) id=location.hash==='#education'?'education':'awards';
-  for(const a of document.querySelectorAll('nav a')) a.classList.toggle('active',a.hash==='#'+id);
-}
-addEventListener('scroll',highlight);
-addEventListener('hashchange',highlight);
-highlight();
-// A field of fine, undulating strands behind the portrait.
-function draw(){
-  const c=$('canvas'), w=c.clientWidth,h=c.clientHeight,d=Math.min(devicePixelRatio,2);
-  c.width=w*d;c.height=h*d;
-  const ctx=c.getContext('2d');
-  ctx.scale(d,d);
-  for(let i=0;i<47;i++){
-    const f=i/46;
-    ctx.beginPath();
-    for(let x=0;x<=w+3;x+=3){
-      const u=(x-w*.74)/510;
-      const y=h*(.58+.26*Math.sin(u*4+f*2.8+2.7)+.31*(f-.5)+.06*Math.cos(u*7+f));
-      ctx.lineTo(x,y);
-    }
-    ctx.strokeStyle='rgba(61,134,226,'+(.14+.12*Math.cos(6*f))+')';
-    ctx.lineWidth=.85;ctx.stroke();
+  const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop);
+  const bottom = document.documentElement.scrollHeight - innerHeight;
+  let current = sections[0];
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top <= offset + 2) current = section;
+  }
+  // Several short sections can share the last available scroll position.
+  if (bottom > 1 && scrollY >= bottom - 2) {
+    current = sections.find(section => '#' + section.id === location.hash &&
+      section.getBoundingClientRect().top >= offset - 2) || sections.at(-1);
+  }
+  for (const link of links) {
+    if (link.hash === '#' + current.id) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
   }
 }
-new ResizeObserver(draw).observe($('#about'));
+for (const event of ['scroll','hashchange','resize','load']) addEventListener(event,highlight);
+highlight();

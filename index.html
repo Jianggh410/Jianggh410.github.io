@@ -10,31 +10,33 @@
 <meta property="og:image" content="https://jianggh410.github.io/assets/research.png">
 <meta property="og:type" content="profile">
 <link rel="icon" href="assets/helix.svg">
-<link rel="stylesheet" href="style.css">
-<script defer src="site.js"></script>
-<header><div class="wrap bar">
-<a class="brand" href="#about"><img src="assets/helix.svg" width="38" alt="">Guohao Jiang</a>
-<nav>
-<a href="#about" data-zh="关于我">About</a><a href="#research" data-zh="科研项目">Research</a><a href="#education" data-zh="教育背景">Education</a><a href="#awards" data-zh="荣誉奖项">Awards</a>
-</nav>
-<button id="language"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-zh="EN">中文</span></button>
-</div></header>
-<main>
-<section id="about">
-<canvas aria-hidden="true"></canvas>
-<div class="wrap intro">
-<div>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="site.js?v=2"></script>
+<div class="layout" id="top">
+<aside>
+<div class="profile">
+<img class="portrait" src="assets/profile.png" alt="Guohao Jiang 蒋国豪" width="199" height="269">
 <h1>Guohao Jiang <span lang="zh-CN">蒋国豪</span></h1>
-<div class="role" data-zh="生命科学学院博士研究生">Ph.D. Student in Life Sciences</div>
-<div class="school" data-zh="清华大学">Tsinghua University</div>
-<p data-zh="我在清华大学研究细胞如何控制基因表达。我将机器学习与功能基因组学相结合，探索 DNA 序列与基因组三维结构如何共同影响基因调控。">I study how cells control gene expression. I combine machine learning with functional genomics to understand how DNA sequences and 3D genome structure shape gene regulation.</p>
+<div data-zh="博士研究生">Ph.D. Student</div>
+<div data-zh="生命科学学院">School of Life Sciences</div>
+<strong data-zh="清华大学">Tsinghua University</strong>
 <div class="links">
 <a href="mailto:jgh24@mails.tsinghua.edu.cn"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>jgh24@mails.tsinghua.edu.cn</a>
 <a class="github" href="https://github.com/Jianggh410" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
 </div></div>
-<img class="portrait" src="assets/profile.png" alt="Guohao Jiang 蒋国豪">
-</div></section>
-<section class="wrap block" id="research">
+<div class="menu">
+<nav>
+<a href="#about" data-zh="关于我">About Me</a><a href="#research" data-zh="科研项目">Research</a><a href="#education" data-zh="教育背景">Education</a><a href="#awards" data-zh="荣誉奖项">Awards</a>
+</nav>
+<button id="language"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-zh="EN">中文</span></button>
+</div>
+</aside>
+<main>
+<section id="about">
+<h2 data-zh="关于我">About Me</h2>
+<p data-zh="我在清华大学研究细胞如何控制基因表达。我将机器学习与功能基因组学相结合，探索 DNA 序列与基因组三维结构如何共同影响基因调控。">I study how cells control gene expression. I combine machine learning with functional genomics to understand how DNA sequences and 3D genome structure shape gene regulation.</p>
+</section>
+<section id="research">
 <h2 data-zh="科研项目">Research</h2>
 <div class="grid">
 <figure><a href="assets/research.png" id="zoom"><img src="assets/research.png" width="1644" height="1002" alt="Decoding gene regulation through high-throughput screening and deep learning"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M4 14v6h6m-6 0 7-7"/></svg></a>
@@ -45,16 +47,17 @@
 <article><h3 data-zh="长基因的转录调控">Transcription of long genes</h3>
 <p data-zh="为什么某些调控因子对长基因的影响更大？我结合遗传筛选、转录组和表观组数据，研究基因结构和序列特征如何影响基因对调控因子的响应。">Why do some regulatory factors affect long genes more than short ones? I combine genetic screens with transcriptomic and epigenomic data to study how gene structure and sequence contribute to these differences.</p></article>
 </div></div></section>
-<section class="wrap block" id="education"><h2 data-zh="教育背景">Education</h2>
+<section id="education"><h2 data-zh="教育背景">Education</h2>
 <div class="row"><strong data-zh="清华大学">Tsinghua University</strong><span data-zh="生命科学学院，直博在读">Ph.D. student, School of Life Sciences</span><time data-zh="2024 至今">2024 – Present</time></div>
 <div class="row"><strong data-zh="中国药科大学">China Pharmaceutical University</strong><span data-zh="药学（基地班），理学学士">B.S. in Pharmacy</span><time>2020 – 2024</time></div>
 </section>
-<section class="wrap block" id="awards"><h2 data-zh="荣誉奖项">Selected Awards</h2>
+<section id="awards"><h2 data-zh="荣誉奖项">Selected Awards</h2>
 <div class="row"><strong data-zh="二等奖">Second Prize</strong><span data-zh="清华大学人工智能创新大赛（技能赛道）">Tsinghua University AI Innovation Competition, Skills Track</span><time>2026</time></div>
 <div class="row"><strong data-zh="三等奖">Third Prize</strong><span data-zh="清华大学第一届 AI 智能体创新大赛">Tsinghua University AI Agent Innovation Competition</span><time>2025</time></div>
 <div class="row"><strong data-zh="国家奖学金">National Scholarship</strong><span data-zh="中国药科大学">China Pharmaceutical University</span><time>2021</time></div>
 </section>
+<footer>© Guohao Jiang <a href="#top" data-zh="回到顶部 ↑">Back to top ↑</a></footer>
 </main>
-<footer class="wrap">© Guohao Jiang <a href="#about" data-zh="回到顶部 ↑">Back to top ↑</a></footer>
+</div>
 <dialog><form method="dialog"><button aria-label="Close / 关闭">×</button></form><img src="assets/research.png" alt="Decoding gene regulation"></dialog>
 </html>
