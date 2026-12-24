@@ -12,10 +12,12 @@ aside{position:sticky;top:var(--top);align-self:start;max-height:calc(100dvh - v
 h1,h2{font-family:Georgia,"Songti SC",serif;line-height:1.25;color:#292c30}
 h1{font-size:26px;margin:18px 0 12px}
 h1 span{font-size:21px;white-space:nowrap}
-.links{display:grid;gap:6px;margin-top:16px;font-size:15px}
+.links{display:flex;gap:4px;margin:12px 0 0 -8px;color:#555}
 .links a,button,nav a,footer{display:flex;align-items:center;gap:8px}
-.links a:first-child{color:var(--accent)}
-.links a:hover,footer a:hover{text-decoration:underline}
+.links a{width:44px;height:44px;justify-content:center}
+.links svg{width:28px;height:28px;fill:currentColor;stroke:none}
+.links a:focus-visible{color:var(--accent)}
+footer a:hover{text-decoration:underline}
 .menu{margin-top:22px}
 nav a{height:40px;gap:12px}
 nav a:before{content:"";width:17px;height:2px;background:#ccc}
@@ -54,7 +56,7 @@ body{font-size:16px}
 aside{display:contents}
 .profile{text-align:center}
 .portrait{margin:auto;width:132px}
-.links{justify-items:center;margin-bottom:16px}
+.links{justify-content:center;margin:10px 0}
 .menu{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--line);font-size:clamp(12px,3.4vw,16px);margin:0 0 24px}
 nav{display:flex;justify-content:space-between;flex:1}
 nav a{height:52px;border-bottom:2px solid transparent}
