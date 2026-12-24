@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://jianggh410.github.io/assets/research.png">
 <meta property="og:type" content="profile">
 <link rel="icon" href="assets/helix.svg">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script defer src="site.js?v=3"></script>
 <div class="layout" id="top">
 <aside>
@@ -38,15 +38,28 @@
 <main>
 <section id="about">
 <h2 data-zh="关于我">About Me</h2>
-<p lang="en">I’m a Ph.D. student in the <a href="https://life.tsinghua.edu.cn/lifeen/">School of Life Sciences at Tsinghua University</a>. I earned my B.S. in Pharmacy at <a href="https://en.cpu.edu.cn/">China Pharmaceutical University</a>, where I led a project on small-molecule inhibitors. During a research internship at the <a href="https://www.ismsz.cn/">Suzhou Institute of Systems Medicine</a>, I studied how a kinase affects cancer cell metastasis.</p>
-<p lang="zh-CN">我在<a href="https://life.tsinghua.edu.cn/">清华大学生命科学学院</a>攻读博士学位。本科就读于<a href="https://www.cpu.edu.cn/">中国药科大学</a>药学基地班，获理学学士学位。本科期间，我主持了一项小分子抑制剂研究项目，也曾在<a href="https://www.ismsz.cn/">中国医学科学院苏州系统医学研究所</a>实习，研究一种激酶如何影响肿瘤细胞转移。</p>
-<p data-zh="同一个基因组，在不同细胞中为什么会呈现出不同的基因表达模式？博士期间，我结合机器学习与功能基因组学，围绕三个问题展开研究。">Cells with the same genome can express very different sets of genes. I use machine learning and functional genomics to understand how cells regulate gene expression, with a focus on three questions.</p>
+<div lang="en">
+<p>I’m a Ph.D. student in the <a href="https://life.tsinghua.edu.cn/lifeen/">School of Life Sciences at Tsinghua University</a>, combining <strong>AI4Science (sequence-to-function modeling)</strong> with <strong>functional genomics</strong>.</p>
+<p>Trained in pharmacy (B.S., <a href="https://en.cpu.edu.cn/">China Pharmaceutical University</a>), my undergraduate work focused on <strong>drug target discovery, validation, and small-molecule inhibitor synthesis</strong>.</p>
+<p>Today, I integrate machine learning with multi-omics experiments to decode <strong>gene regulation</strong> and uncover the functions of genomic <strong>“dark matter”</strong>—aiming to identify novel <strong>drug targets and therapeutic strategies</strong>. My work currently focuses on three questions:</p>
 <ul>
-<li data-zh="能否根据 DNA 序列和染色质开放性，预测基因表达如何随细胞状态变化？">Can DNA sequence and chromatin accessibility help us predict how gene expression changes across cell states?</li>
-<li data-zh="基因组的三维结构能否帮助我们判断一个调控元件影响哪些基因？">Can the 3D structure of the genome help us identify which genes a regulatory element controls?</li>
-<li data-zh="为什么有些转录调控因子对长基因的影响比对短基因更大？">Why do some transcriptional regulators affect long genes more strongly than short ones?</li>
+<li><strong>Prediction:</strong> Can DNA sequence and epigenomic context predict regulatory activity and decipher the underlying regulatory rules?</li>
+<li><strong>Mechanism:</strong> What are the molecular mechanisms and physiological functions linking regulatory elements to their target genes?</li>
+<li><strong>Translation:</strong> Can regulatory elements in the genomic “dark matter” serve as novel drug targets or therapeutic strategies?</li>
 </ul>
-<p data-zh="如果你也对这些问题感兴趣，欢迎来信交流。">If you’re working on related questions or would like to compare ideas, I’d love to hear from you.</p>
+<p>Always happy to connect and exchange ideas!</p>
+</div>
+<div lang="zh-CN">
+<p>我在<a href="https://life.tsinghua.edu.cn/">清华大学生命科学学院</a>攻读博士学位，研究方向结合了<strong>科学智能（AI4Science，序列到功能建模）</strong>与<strong>功能基因组学</strong>。</p>
+<p>我本科毕业于<a href="https://www.cpu.edu.cn/">中国药科大学</a>药学专业，获理学学士学位。本科期间，我主要从事<strong>药物靶点发现与验证，以及小分子抑制剂合成</strong>。</p>
+<p>目前，我将机器学习与多组学实验相结合，解析<strong>基因调控</strong>机制，探索基因组<strong>“暗物质”</strong>的功能，希望从中发现新的<strong>药物靶点和治疗策略</strong>。我主要关注以下三个问题。</p>
+<ul>
+<li><strong>预测：</strong>能否结合 DNA 序列和表观基因组信息，预测调控活性并揭示其背后的调控规律？</li>
+<li><strong>机制：</strong>调控元件通过哪些分子机制影响靶基因？这些调控过程发挥了怎样的生理功能？</li>
+<li><strong>转化：</strong>基因组“暗物质”中的调控元件能否成为新的药物靶点，或为开发新的治疗策略提供思路？</li>
+</ul>
+<p>欢迎随时与我联系，交流想法！</p>
+</div>
 </section>
 <section id="research">
 <h2 data-zh="科研项目">Research</h2>
@@ -54,19 +67,20 @@
 <figure><a href="assets/research.png" id="zoom"><img src="assets/research.png" width="1644" height="1002" alt="Decoding gene regulation through high-throughput screening and deep learning"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M4 14v6h6m-6 0 7-7"/></svg></a>
 <figcaption data-zh="解析基因调控机制">Decoding gene regulation</figcaption></figure>
 <div>
-<article><h3>SPACE</h3>
-<p data-zh="我正在开发多模态模型，利用 DNA 序列和染色质开放性预测不同细胞状态下的基因表达与三维基因组互作，并用 CRISPR 扰动数据评估模型识别调控元件与靶基因关联的能力。">I’m developing a model that uses DNA sequence and chromatin accessibility to predict gene expression and 3D genome contacts across cell states. I use CRISPR perturbation data to test which regulatory elements influence each gene.</p></article>
-<article><h3 data-zh="长基因的转录调控">Transcription of long genes</h3>
-<p data-zh="为什么某些调控因子对长基因的影响更大？我结合遗传筛选、转录组和表观组数据，研究基因结构和序列特征如何影响基因对调控因子的响应。">Why do some regulatory factors affect long genes more than short ones? I combine genetic screens with transcriptomic and epigenomic data to study how gene structure and sequence contribute to these differences.</p></article>
+<article><h3 data-zh="SPACE：不同细胞状态下的基因调控">SPACE: Cell-state-aware gene regulation</h3>
+<p data-zh="我正在开发多模态模型 SPACE，整合 DNA 序列和染色质开放性信息，预测不同细胞状态下的基因表达与三维基因组互作。我利用 CRISPR 扰动数据改进并评估模型对增强子与靶基因关联的预测。">I’m developing SPACE, a multimodal model that integrates DNA sequence and chromatin accessibility to predict gene expression and 3D genome contacts across cell states. I use CRISPR perturbation data to refine and evaluate its predictions of enhancer–gene links.</p></article>
+<article><h3 data-zh="通过全基因组 CRISPR 筛选发现调控增强子与启动子互作的因子">Discovery of enhancer–promoter regulators through genome-wide CRISPR screening</h3>
+<p data-zh="我研究通过全基因组 CRISPR 筛选发现的候选调控因子，探索它们如何影响增强子与启动子之间的互作，并选择性地作用于靶基因。我结合多组学分析与实验设计，研究其背后的分子机制。">I study candidate regulators identified through genome-wide CRISPR screening to understand how they influence enhancer–promoter interactions and selectively affect target genes. I combine multi-omics analysis with experimental design to investigate the underlying mechanisms.</p></article>
 </div></div></section>
 <section id="education"><h2 data-zh="教育背景">Education</h2>
 <div class="row"><strong data-zh="清华大学">Tsinghua University</strong><span data-zh="生命科学学院，直博在读">Ph.D. student, School of Life Sciences</span><time data-zh="2024 至今">2024 – Present</time></div>
 <div class="row"><strong data-zh="中国药科大学">China Pharmaceutical University</strong><span data-zh="药学（基地班），理学学士">B.S. in Pharmacy</span><time>2020 – 2024</time></div>
 </section>
-<section id="awards"><h2 data-zh="荣誉奖项">Selected Awards</h2>
-<div class="row"><strong data-zh="二等奖">Second Prize</strong><span data-zh="清华大学人工智能创新大赛（技能赛道）">Tsinghua University AI Innovation Competition, Skills Track</span><time>2026</time></div>
+<section id="awards"><h2 data-zh="荣誉与奖项">Selected Honors and Awards</h2>
 <div class="row"><strong data-zh="三等奖">Third Prize</strong><span data-zh="清华大学第一届 AI 智能体创新大赛">Tsinghua University AI Agent Innovation Competition</span><time>2025</time></div>
-<div class="row"><strong data-zh="国家奖学金">National Scholarship</strong><span data-zh="中国药科大学">China Pharmaceutical University</span><time>2021</time></div>
+<div class="row"><strong data-zh="三等奖">Third Prize</strong><span data-zh="第八届全国大学生物理实验竞赛">8th National College Physics Experiment Competition</span><time>2022</time></div>
+<div class="row"><strong data-zh="“苏州工业园区”奖学金">Suzhou Industrial Park Scholarship</strong><time data-zh="2021–2022 学年">2021–2022</time></div>
+<div class="row"><strong data-zh="本科生国家奖学金">National Scholarship for Undergraduate Students</strong><time>2021</time></div>
 </section>
 <footer>© Guohao Jiang <a href="#top" data-zh="回到顶部 ↑">Back to top ↑</a></footer>
 </main>
